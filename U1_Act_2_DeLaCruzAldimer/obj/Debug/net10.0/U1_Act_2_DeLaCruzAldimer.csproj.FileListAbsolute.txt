@@ -1,0 +1,14 @@
+C:\Users\moral\source\repos\U1_Act_2_DeLaCruzAldimer\U1_Act_2_DeLaCruzAldimer\bin\Debug\net10.0\U1_Act_2_DeLaCruzAldimer.exe
+C:\Users\moral\source\repos\U1_Act_2_DeLaCruzAldimer\U1_Act_2_DeLaCruzAldimer\bin\Debug\net10.0\U1_Act_2_DeLaCruzAldimer.deps.json
+C:\Users\moral\source\repos\U1_Act_2_DeLaCruzAldimer\U1_Act_2_DeLaCruzAldimer\bin\Debug\net10.0\U1_Act_2_DeLaCruzAldimer.runtimeconfig.json
+C:\Users\moral\source\repos\U1_Act_2_DeLaCruzAldimer\U1_Act_2_DeLaCruzAldimer\bin\Debug\net10.0\U1_Act_2_DeLaCruzAldimer.dll
+C:\Users\moral\source\repos\U1_Act_2_DeLaCruzAldimer\U1_Act_2_DeLaCruzAldimer\bin\Debug\net10.0\U1_Act_2_DeLaCruzAldimer.pdb
+C:\Users\moral\source\repos\U1_Act_2_DeLaCruzAldimer\U1_Act_2_DeLaCruzAldimer\obj\Debug\net10.0\U1_Act_2_DeLaCruzAldimer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\moral\source\repos\U1_Act_2_DeLaCruzAldimer\U1_Act_2_DeLaCruzAldimer\obj\Debug\net10.0\U1_Act_2_DeLaCruzAldimer.AssemblyInfoInputs.cache
+C:\Users\moral\source\repos\U1_Act_2_DeLaCruzAldimer\U1_Act_2_DeLaCruzAldimer\obj\Debug\net10.0\U1_Act_2_DeLaCruzAldimer.AssemblyInfo.cs
+C:\Users\moral\source\repos\U1_Act_2_DeLaCruzAldimer\U1_Act_2_DeLaCruzAldimer\obj\Debug\net10.0\U1_Act_2_DeLaCruzAldimer.csproj.CoreCompileInputs.cache
+C:\Users\moral\source\repos\U1_Act_2_DeLaCruzAldimer\U1_Act_2_DeLaCruzAldimer\obj\Debug\net10.0\U1_Act_2_DeLaCruzAldimer.dll
+C:\Users\moral\source\repos\U1_Act_2_DeLaCruzAldimer\U1_Act_2_DeLaCruzAldimer\obj\Debug\net10.0\refint\U1_Act_2_DeLaCruzAldimer.dll
+C:\Users\moral\source\repos\U1_Act_2_DeLaCruzAldimer\U1_Act_2_DeLaCruzAldimer\obj\Debug\net10.0\U1_Act_2_DeLaCruzAldimer.pdb
+C:\Users\moral\source\repos\U1_Act_2_DeLaCruzAldimer\U1_Act_2_DeLaCruzAldimer\obj\Debug\net10.0\U1_Act_2_DeLaCruzAldimer.genruntimeconfig.cache
+C:\Users\moral\source\repos\U1_Act_2_DeLaCruzAldimer\U1_Act_2_DeLaCruzAldimer\obj\Debug\net10.0\ref\U1_Act_2_DeLaCruzAldimer.dll
